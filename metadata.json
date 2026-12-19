@@ -1,0 +1,8 @@
+{
+  "name": "Maison Al-Noor — Luxury International Fashion House",
+  "description": "Haute couture abayas, jalabiyas, evening dresses, and bespoke co-ord sets crafted for retail and international wholesale clientele.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
